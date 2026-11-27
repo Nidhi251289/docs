@@ -264,7 +264,7 @@ mxplatform:
     username: "administrator"
     password: "admin-password"
   spec:
-    appURL: "https://app.example.com"
+    appURL: "app.example.com"
     sourceURL: "oci-image://registry/app:tag"
     database:
       servicePlan: "your-db-plan"
@@ -272,6 +272,7 @@ mxplatform:
       servicePlan: "your-storage-plan"
     runtime:
       mxAdminPassword: "admin-password"
+      applicationRootUrl: "https://md.mxplatform.net"
 
 ## Required for Connected mode
 mx-privatecloud:
